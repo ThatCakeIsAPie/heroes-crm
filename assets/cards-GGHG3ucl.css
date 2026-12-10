@@ -1,0 +1,1 @@
+@keyframes chat-flash{0%,60%{background-color:color-mix(in srgb,var(--brand-sky) 22%,transparent)}to{background-color:transparent}}.chat-flash{animation:chat-flash 2.2s ease-out;border-radius:14px}@media(prefers-reduced-motion:reduce){.chat-flash{animation:none;outline:2px solid var(--focus-ring);outline-offset:2px}}

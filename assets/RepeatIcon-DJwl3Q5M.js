@@ -1,0 +1,1 @@
+import{j as e}from"./vendor-react-B3YSxren.js";import{y as a}from"./index-DPhzD83u.js";import{bw as t}from"./vendor-lucide-VxaK9H-g.js";function o({className:r}){return e.jsx("span",{role:"img","aria-label":"Repeating event",className:a("inline-flex shrink-0 text-muted-foreground",r),children:e.jsx(t,{className:"size-3.5","aria-hidden":"true"})})}export{o as R};
